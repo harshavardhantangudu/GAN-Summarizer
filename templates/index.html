@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GAN Text Summarizer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>GAN Text Summarizer</h1>
+
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <button onclick="summarizeText()">Generate Summary</button>
+
+    <h3>Generated Summary:</h3>
+    <p id="result"></p>
+</div>
+
+<form method="post" action="/summarize">
+<script src="/static/script.js"></script>
+
+</body>
+</html>
